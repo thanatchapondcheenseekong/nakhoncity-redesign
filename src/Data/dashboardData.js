@@ -1,0 +1,185 @@
+// src/data/dashboardData.js
+// โครงสร้างตรงตามตาราง budget_years และ budget_items ใน Database_NakhonCity_2.pdf
+export const budgetYearsData = [
+  {
+    id: 1,
+    fiscal_year: 2568,
+    period_label: "1 ตุลาคม 2567 - 30 กันยายน 2568",
+    status_label: "ปิดงบประมาณแล้ว",
+    is_latest: true,
+    total_est_income: 1380000000.0,
+    total_act_income: 1424481085.35,
+    total_est_expense: 1380000000.0,
+    total_act_expense: 1327257005.7,
+    items: [
+      // flow_type: 'income' (เปรียบเทียบรายรับ)
+      {
+        id: 1,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "ภาษีอากร",
+        estimated_amount: 150000000,
+        actual_amount: 118000000,
+      },
+      {
+        id: 2,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "ค่าธรรมเนียมฯ",
+        estimated_amount: 55000000,
+        actual_amount: 40000000,
+      },
+      {
+        id: 3,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "ทรัพย์สิน",
+        estimated_amount: 25000000,
+        actual_amount: 32000000,
+      },
+      {
+        id: 4,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "สาธารณูปโภค",
+        estimated_amount: 28000000,
+        actual_amount: 42000000,
+      },
+      {
+        id: 5,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "เบ็ดเตล็ด",
+        estimated_amount: 25000000,
+        actual_amount: 45000000,
+      },
+      {
+        id: 6,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "ทุน",
+        estimated_amount: 22000000,
+        actual_amount: 40000000,
+      },
+      {
+        id: 7,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "ภาษีจัดสรร",
+        estimated_amount: 330000000,
+        actual_amount: 290000000,
+      },
+      {
+        id: 8,
+        budget_year_id: 1,
+        flow_type: "income",
+        category_name: "เงินอุดหนุน",
+        estimated_amount: 850000000,
+        actual_amount: 885000000,
+      },
+
+      // flow_type: 'outcome' (เปรียบเทียบรายจ่าย)
+      {
+        id: 9,
+        budget_year_id: 1,
+        flow_type: "outcome",
+        category_name: "งบกลาง",
+        estimated_amount: 120000000,
+        actual_amount: 95000000,
+      },
+      {
+        id: 10,
+        budget_year_id: 1,
+        flow_type: "outcome",
+        category_name: "งบบุคลากร",
+        estimated_amount: 48000000,
+        actual_amount: 38000000,
+      },
+      {
+        id: 11,
+        budget_year_id: 1,
+        flow_type: "outcome",
+        category_name: "งบดำเนินงาน",
+        estimated_amount: 15000000,
+        actual_amount: 35000000,
+      },
+      {
+        id: 12,
+        budget_year_id: 1,
+        flow_type: "outcome",
+        category_name: "งบลงทุน",
+        estimated_amount: 15000000,
+        actual_amount: 35000000,
+      },
+      {
+        id: 13,
+        budget_year_id: 1,
+        flow_type: "outcome",
+        category_name: "งบเงินอุดหนุน",
+        estimated_amount: 15000000,
+        actual_amount: 35000000,
+      },
+      {
+        id: 14,
+        budget_year_id: 1,
+        flow_type: "outcome",
+        category_name: "งบรายจ่ายอื่น",
+        estimated_amount: 15000000,
+        actual_amount: 35000000,
+      },
+    ],
+  },
+];
+
+export const complaintStatsData = [
+  {
+    id: 1,
+    year: "2568",
+    title: "สถิติการร้องเรียนทุจริตและการประพฤติมิชอบ ประจำปี ๒๕๖๘",
+    fileType: "XLSX",
+    href: "https://www.nakhoncity.org/document/2568/corrupt/corrupt210669-1.xlsx",
+  },
+  {
+    id: 2,
+    year: "2568",
+    title: "สถิติการร้องเรียนทุจริตและการประพฤติมิชอบ ประจำปี ๒๕๖๘",
+    fileType: "PDF",
+    href: "https://www.nakhoncity.org/document/2568/corrupt/corrupt210669-1.pdf",
+  },
+  {
+    id: 3,
+    year: "2567",
+    title: "สถิติการร้องเรียนทุจริตและการประพฤติมิชอบ ประจำปี ๒๕๖๗",
+    fileType: "PDF",
+    href: "https://www.nakhoncity.org/document/2566/corruption180268.pdf",
+  },
+  {
+    id: 4,
+    year: "2566",
+    title: "สถิติเรื่องร้องเรียนการทุจริตและประพฤติมิชอบ พ.ศ. 2566",
+    fileType: "Web",
+    href: "https://www.nakhoncity.org/corrupt2566.php",
+  },
+  {
+    id: 5,
+    year: "2565",
+    title: "สถิติเรื่องร้องเรียนการทุจริตและประพฤติมิชอบ พ.ศ. 2565",
+    fileType: "Web",
+    href: "https://www.nakhoncity.org/corrupt2565.php",
+  },
+];
+
+export const complaintArchive2564Data = [
+  {
+    id: 1,
+    title: "สถิติเรื่องร้องเรียนการทุจริตฯ ประจำปีงบประมาณ พ.ศ. 2564",
+    fileType: "PDF",
+    href: "https://www.nakhoncity.org/document/2565/31/sathiti2564.pdf",
+  },
+  {
+    id: 2,
+    title: "สถิติเรื่องร้องเรียนการทุจริต",
+    fileType: "PDF",
+    href: "https://www.nakhoncity.org/document/2564/23042564.pdf",
+  },
+];
